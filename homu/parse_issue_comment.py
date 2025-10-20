@@ -54,6 +54,7 @@ class IssueCommentCommand:
 
     @classmethod
     def retry(cls):
+        """TODO: Implement this function"""
         return cls('retry')
 
     @classmethod
